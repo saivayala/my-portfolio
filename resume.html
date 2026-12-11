@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sai Kumar Vayala — Resume</title>
-<meta name="description" content="Resume of Sai Kumar Vayala, Certified Integration Engineer with 5+ years across MuleSoft, Workato, and Oracle Integration Cloud.">
+<meta name="description" content="Resume of Sai Kumar Vayala, Senior Integration Engineer with 5+ years across MuleSoft, Workato, and Oracle Integration Cloud.">
 <style>
     /* ATS-friendly: single column, standard fonts, real text, logical headings, no tables/columns/graphics */
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -16,6 +16,8 @@
         line-height: 1.45;
         font-size: 15px;
         padding: 24px 12px;
+        font-variant-ligatures: none;
+        font-feature-settings: "liga" 0, "clig" 0;
     }
     .toolbar {
         max-width: 820px;
@@ -78,8 +80,8 @@
     ul { margin: 5px 0 0 18px; }
     li { font-size: 13.5px; margin-bottom: 3px; }
 
-    .skills-row { font-size: 13.5px; margin-bottom: 4px; }
-    .skills-row strong { display: inline-block; min-width: 168px; color: var(--ink); }
+    .skills-row { font-size: 13.5px; margin-bottom: 4px; display: grid; grid-template-columns: 210px 1fr; column-gap: 8px; }
+    .skills-row strong { color: var(--ink); }
 
     .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 28px; }
     .cert-item, .edu-item { font-size: 13.5px; margin-bottom: 4px; }
@@ -87,9 +89,9 @@
     .edu-item span { color: var(--muted); font-size: 13px; }
 
     @media print {
-        /* Zero the paper margin and bake the whitespace into the page padding,
-           so margins always render regardless of the print dialog's margin setting. */
-        @page { margin: 0; size: letter; }
+        /* Paper margins live on @page so they repeat on every printed page
+           (padding on .page would only apply to the first and last page). */
+        @page { size: letter; margin: 0.5in 0.6in; }
         html, body {
             background: #fff;
             margin: 0;
@@ -102,25 +104,24 @@
         .toolbar { display: none; }
         .page {
             box-shadow: none;
-            max-width: 100%;
-            width: 100%;
+            max-width: none;
+            width: auto;
             margin: 0;
-            padding: 0.6in 0.7in;   /* visual margin lives here */
+            padding: 0;
         }
         a { color: var(--ink); text-decoration: none; }
 
-        /* keep blocks intact across page breaks */
-        section { break-inside: avoid; page-break-inside: avoid; margin-bottom: 14px; }
-        .job { break-inside: avoid; page-break-inside: avoid; }
-        li, .cert-item, .edu-item { break-inside: avoid; page-break-inside: avoid; }
-        h2 { break-after: avoid; page-break-after: avoid; }
+        /* Let long sections flow across pages; keep individual entries intact. */
+        section { margin-bottom: 14px; }
+        li, .cert-item, .edu-item, .skills-row { break-inside: avoid; page-break-inside: avoid; }
+        h2, .job-head { break-after: avoid; page-break-after: avoid; }
         header { break-after: avoid; page-break-after: avoid; }
         ul { margin-top: 4px; }
     }
     @media (max-width: 640px) {
         .page { padding: 28px 22px; }
         .two-col { grid-template-columns: 1fr; }
-        .skills-row strong { min-width: 0; display: block; }
+        .skills-row { grid-template-columns: 1fr; }
     }
 </style>
 </head>
@@ -135,29 +136,36 @@
 <main class="page">
     <header>
         <h1>SAI KUMAR VAYALA</h1>
-        <div class="role">Certified Integration Engineer</div>
+        <div class="role">Senior Integration Engineer</div>
         <div class="contact">
-            <span><a href="mailto:saikumarvayala@gmail.com">saikumarvayala@gmail.com</a></span>
+            <span>Andhra Pradesh, India</span>
             <span class="sep">|</span>
+            <span><a href="tel:+917093639187">+91 7093639187</a></span>
+            <span class="sep">|</span>
+            <span><a href="mailto:saikumarvayala@gmail.com">saikumarvayala@gmail.com</a></span>
+        </div>
+        <div class="contact">
             <span><a href="https://www.linkedin.com/in/vayala-saikumar" target="_blank" rel="noopener">linkedin.com/in/vayala-saikumar</a></span>
             <span class="sep">|</span>
-            <span><a href="https://saivayala.github.io" target="_blank" rel="noopener">saivayala.github.io</a></span>
+            <span><a href="https://saivayala.github.io/my-portfolio/" target="_blank" rel="noopener">saivayala.github.io/my-portfolio</a></span>
         </div>
     </header>
 
     <section>
         <h2>Professional Summary</h2>
-        <p class="summary">Certified Integration Engineer with 5+ years of experience designing, developing, and implementing robust API integrations and seamless data flow solutions. Proven expertise across MuleSoft, Oracle Integration Cloud, Workato, and Dell Boomi, with a strong track record across finance, marketing, healthcare, and e-commerce domains. Skilled in Python scripting, AWS Lambda, and CI/CD pipelines. Adept at translating complex business requirements into scalable, efficient, high-quality integration solutions.</p>
+        <p class="summary">Senior Integration Engineer at Coursera with 5+ years of experience designing, developing, and implementing robust API integrations and seamless data flow solutions. Proven expertise across MuleSoft, Oracle Integration Cloud, Workato, and Dell Boomi, with a strong track record across finance, marketing, healthcare, and e-commerce domains. Skilled in Python scripting, AWS Lambda, and CI/CD pipelines, and experienced in managing Retool, including consolidating the Udemy and Coursera Retool instances during the Coursera + Udemy merger. Adept at translating complex business requirements into scalable, efficient, high-quality integration solutions.</p>
     </section>
 
     <section>
         <h2>Core Skills</h2>
-        <div class="skills-row"><strong>Integration Platforms:</strong> Workato, MuleSoft Anypoint Platform, Oracle Integration Cloud (OIC), Dell Boomi</div>
-        <div class="skills-row"><strong>Programming &amp; Scripting:</strong> Python, Java, C, DataWeave, SQL</div>
-        <div class="skills-row"><strong>Cloud &amp; APIs:</strong> AWS Lambda, REST &amp; SOAP Web Services, Google Cloud Platform, CI/CD Pipelines</div>
-        <div class="skills-row"><strong>Data &amp; Databases:</strong> Oracle SQL, Microsoft SQL Server, Databricks (EDS Ingestions), SFTP / XML / CSV</div>
-        <div class="skills-row"><strong>Enterprise Systems:</strong> Salesforce, Oracle HCM, Oracle Fusion, Braze, SurveyMonkey, Concur</div>
-        <div class="skills-row"><strong>Other:</strong> Prompt Engineering, Android Application Development</div>
+        <div class="skills-row"><strong>Integration Platforms:</strong> Workato, Oracle Integration Cloud (OIC), MuleSoft Anypoint Platform, Dell Boomi</div>
+        <div class="skills-row"><strong>Oracle Cloud:</strong> Oracle Fusion ERP &amp; HCM, FBDI, BI Publisher, OTBI</div>
+        <div class="skills-row"><strong>Programming &amp; Scripting:</strong> Python, SQL, PL/SQL, Java, C, DataWeave</div>
+        <div class="skills-row"><strong>Cloud &amp; APIs:</strong> AWS Lambda, Google Cloud Platform, REST &amp; SOAP web services</div>
+        <div class="skills-row"><strong>Data &amp; Formats:</strong> Oracle Database, Microsoft SQL Server, Databricks (EDS ingestions), SFTP / XML / CSV</div>
+        <div class="skills-row"><strong>Business Applications:</strong> Salesforce, Braze, SurveyMonkey, Concur, Retool</div>
+        <div class="skills-row"><strong>Testing &amp; Delivery:</strong> Postman, SoapUI, CI/CD pipelines, full SDLC (requirements, technical specifications, SIT, UAT)</div>
+        <div class="skills-row"><strong>AI &amp; Other:</strong> Agentic AI (Workato Genies), Prompt Engineering, Android Application Development</div>
     </section>
 
     <section>
@@ -165,8 +173,23 @@
 
         <div class="job">
             <div class="job-head">
+                <span><span class="job-title">Senior Integration Engineer</span> &mdash; <span class="job-company">Coursera</span></span>
+                <span class="job-dates">Mar 2026 to Present</span>
+            </div>
+            <ul>
+                <li>Design, develop, and maintain APIs and Workato automations that connect Coursera's systems and platforms in partnership with the engineering team.</li>
+                <li>Built Workato Genies (AI agents) to automate access provisioning across internal systems.</li>
+                <li>Built Workato Genies for automated error handling and reprocessing of failed integration jobs.</li>
+                <li>Manage the Retool platform as part of the IT function, supporting the company's internal tools.</li>
+                <li>Led the Retool migration and consolidation of Udemy and Coursera Retool instances into a single unified platform as part of the Coursera + Udemy merger.</li>
+                <li>Collaborate with stakeholders to translate complex business requirements into scalable technical designs and solutions.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-head">
                 <span><span class="job-title">Integration Engineer</span> &mdash; <span class="job-company">Coursera</span></span>
-                <span class="job-dates">Jul 2023 &ndash; Present</span>
+                <span class="job-dates">Aug 2023 to Feb 2026</span>
             </div>
             <ul>
                 <li>Led engineering and maintenance of business-critical integrations, automating internal processes and optimizing data flow across the organization.</li>
@@ -174,18 +197,20 @@
                 <li>Developed real-time and bulk integrations with Databricks, Salesforce, Braze, and SurveyMonkey using Workato, Python, and AWS Lambda.</li>
                 <li>Implemented a CI/CD pipeline for Workato via Slack, enabling efficient and reliable recipe deployment across environments.</li>
                 <li>Engineered integration of LinkedIn and TikTok analytics into Databricks (EDS), empowering data scientists with key engagement metrics.</li>
-                <li>Collaborated with stakeholders to translate complex business requirements into scalable technical designs and solutions.</li>
             </ul>
         </div>
 
         <div class="job">
             <div class="job-head">
                 <span><span class="job-title">Staff Consultant</span> &mdash; <span class="job-company">Apps Associates</span></span>
-                <span class="job-dates">Apr 2023 &ndash; Jun 2023</span>
+                <span class="job-dates">Apr 2023 to Jul 2023</span>
             </div>
             <ul>
                 <li>Managed diverse integration projects using MuleSoft, Oracle Integration Cloud (OIC), and Workato across multiple client engagements.</li>
-                <li>Applied expertise across Oracle HCM modules (Finance, HRMS) and Salesforce integrations to deliver quality solutions on time.</li>
+                <li>Applied expertise across Oracle Fusion ERP (Finance) and Oracle HCM (HRMS), along with Salesforce integrations, to deliver quality solutions on time.</li>
+                <li>Built inbound and outbound OIC integrations between Oracle Cloud and third-party applications using REST and SOAP adapters and orchestration patterns.</li>
+                <li>Loaded AP invoices, GL journals, and conversion data into Oracle Fusion using FBDI, and developed BI Publisher and OTBI reports.</li>
+                <li>Followed the full SDLC on every engagement: gathered requirements with clients, wrote technical specifications, and supported SIT and UAT with business users.</li>
                 <li>Ensured seamless data exchange by handling file types including SFTP, XML, and CSV.</li>
             </ul>
         </div>
@@ -193,11 +218,12 @@
         <div class="job">
             <div class="job-head">
                 <span><span class="job-title">Associate Consultant</span> &mdash; <span class="job-company">Apps Associates</span></span>
-                <span class="job-dates">Jan 2022 &ndash; Mar 2023</span>
+                <span class="job-dates">Jan 2022 to Mar 2023</span>
             </div>
             <ul>
                 <li>Contributed to multiple integration projects, developing deep expertise across MuleSoft, OIC, and Workato.</li>
                 <li>Spearheaded the organization's inaugural Workato implementation, establishing reusable best practices for the team.</li>
+                <li>Wrote SQL and PL/SQL for Oracle-based integrations and tested REST and SOAP services using Postman and SoapUI.</li>
                 <li>Managed diverse file types (SFTP, XML, CSV) for smooth data exchange, alongside Oracle HCM and Salesforce integrations.</li>
             </ul>
         </div>
@@ -205,7 +231,7 @@
         <div class="job">
             <div class="job-head">
                 <span><span class="job-title">Associate Trainee</span> &mdash; <span class="job-company">Apps Associates</span></span>
-                <span class="job-dates">Jan 2021 &ndash; Dec 2021</span>
+                <span class="job-dates">Jan 2021 to Dec 2021</span>
             </div>
             <ul>
                 <li>Gained proficiency in MuleSoft, Workato, and OIC, adapting quickly to diverse platform functionalities.</li>
@@ -219,10 +245,11 @@
         <h2>Key Projects</h2>
         <ul>
             <li><strong>MuleSoft to Workato Migration:</strong> Migrated 10+ complex integrations to Workato at Coursera, achieving $400K in cost savings while maintaining business continuity (real-time, scheduled, and API-based integrations).</li>
+            <li><strong>Retool Migration &amp; Consolidation:</strong> Led the migration and consolidation of Udemy and Coursera Retool instances into a single unified platform as part of the Coursera + Udemy merger.</li>
             <li><strong>Social Media Analytics Integration:</strong> Integrated LinkedIn and TikTok analytics into Databricks EDS to optimize marketing content strategy based on engagement metrics.</li>
             <li><strong>Salesforce Multi-Instance Integrations:</strong> Built integrations across multiple Salesforce instances ensuring data consistency and integrity.</li>
             <li><strong>Braze Email Automation:</strong> Automated promotional and confirmation email delivery via a Salesforce-to-Braze integration.</li>
-            <li><strong>AR &amp; AP Invoices (OIC):</strong> Streamlined Accounts Payable and General Ledger journal creation from diverse payment sources to Oracle Finance Cloud.</li>
+            <li><strong>AR &amp; AP Invoices (OIC):</strong> Streamlined Accounts Payable and General Ledger journal creation from diverse payment sources to Oracle Finance Cloud using FBDI (Procure-to-Pay).</li>
             <li><strong>Concur to Oracle Fusion AP &amp; GL:</strong> Automated AP Invoice and GL Journal creation in Oracle Fusion from Concur expense files using Workato.</li>
             <li><strong>GCP to Salesforce Integration:</strong> Established bi-directional communication between Salesforce and Google Cloud Platform using MuleSoft.</li>
         </ul>
@@ -230,28 +257,28 @@
 
     <section>
         <h2>Certifications</h2>
-        <div class="two-col">
-            <div class="cert-item">Oracle Cloud Platform Application Integration 2021 Certified Specialist</div>
-            <div class="cert-item">MuleSoft Certified Developer &mdash; Level 1</div>
-            <div class="cert-item">Workato Automation Pro I, II &amp; III</div>
-            <div class="cert-item">Enterprise Automation by Workato</div>
-            <div class="cert-item">Boomi Associate Developer 2022</div>
-            <div class="cert-item">Boomi Professional Developer 2023</div>
-            <div class="cert-item">Integration Developer Certification by Workato</div>
-            <div class="cert-item">Android Developer Nanodegree &mdash; Udacity</div>
-        </div>
+        <ul>
+            <li>Oracle Cloud Platform Application Integration 2021 Certified Specialist</li>
+            <li>MuleSoft Certified Developer &mdash; Level 1</li>
+            <li>Workato Automation Pro I, II &amp; III</li>
+            <li>Enterprise Automation by Workato</li>
+            <li>Boomi Associate Developer 2022</li>
+            <li>Boomi Professional Developer 2023</li>
+            <li>Integration Developer Certification by Workato</li>
+            <li>Android Developer Nanodegree &mdash; Udacity</li>
+        </ul>
     </section>
 
     <section>
         <h2>Education</h2>
-        <div class="two-col">
+        <div>
             <div class="edu-item">
                 <strong>B.Tech, Computer Science &amp; Engineering</strong>
-                <span>Narasaraopeta Engineering College &middot; 2016 &ndash; 2020</span>
+                <span>Narasaraopeta Engineering College, 2016 to 2020</span>
             </div>
             <div class="edu-item">
                 <strong>Intermediate (Computers)</strong>
-                <span>Kendriya Vidyalaya &middot; 2014 &ndash; 2016</span>
+                <span>Kendriya Vidyalaya, 2014 to 2016</span>
             </div>
         </div>
     </section>
